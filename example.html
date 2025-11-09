@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Мой первый сайт</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #f5f5f5;
+    }
+    h1 {
+      color: #333;
+    }
+    button {
+      font-size: 16px;
+      border: none;
+      background-color: #4CAF50;
+      color: white;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #45a049;
+    }
+  </style>
+</head>
+<body>
+  <h1>Привет, мир!</h1>
+  <h2>HHhhh</h2>
+  <h6>HEllooo</h6>
+  <p>Это наш первый сайт.</p>
+  <button onclick="changeText()">Нажми меня</button>
+
+  <script>
+    function changeText() {
+      document.querySelector('p').textContent = 'Ты нажал на кнопку!';
+    }
+  </script>
+</body>
+</html>
